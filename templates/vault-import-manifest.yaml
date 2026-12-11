@@ -1,0 +1,27 @@
+dataset:
+  name: "DATASET_NAME"
+  version: "1.0.0"
+  classification: "APPROVED_CLASSIFICATION"
+  source_reference: "REDACTED_SOURCE_REFERENCE"
+  schema_file: "path/to/schema.json"
+  json_files: ["path/to/data.json"]
+storage:
+  provider: "vault"
+  mount: "ADMIN_APPROVED_MOUNT"
+  path_prefix: "ADMIN_APPROVED_PREFIX"
+  engine: "ADMIN_APPROVED_ENGINE"
+  payload_size_checked: false
+  versioning_checked: false
+  policy_reviewed: false
+  audit_retention_reviewed: false
+  backup_recovery_reviewed: false
+runtime_access:
+  identity_reference: "APPROVED_WORKLOAD_IDENTITY"
+  read_policy_reference: "APPROVED_POLICY"
+  secret_values_in_dataset: false
+approval:
+  data_owner: null
+  vault_admin: null
+  security_review: null
+  import_operator: null
+  approved: false

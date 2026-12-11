@@ -1,0 +1,41 @@
+migration:
+  id: "UNIQUE_ID"
+  profile: "profiles/PROFILE.yaml"
+  status: "PROPOSED" # PROPOSED | GENERATED | COMPILED | EXECUTED | PASSED | HUMAN_APPROVED
+  unit:
+    specifications: ["path/to/specification"]
+    business_journey: "NAME"
+    allowed_paths: ["path/to/approved/scope"]
+  evidence:
+    analyst_report: "path/to/analysis.md"
+    dependency_map: "path/to/dependencies.md"
+    architecture_blueprint: "path/to/blueprint.md"
+  test_data:
+    inventory: "path/to/inventory.md"
+    mapping: "path/to/mapping.md"
+    schema: "path/to/schema.json"
+    reconciliation: "path/to/reconciliation.md"
+    vault_import_manifest: "path/to/vault-import.yaml"
+    import_human_approved: false
+  changes:
+    generated: []
+    modified: []
+    excluded: []
+  validation:
+    static_review: "NOT_RUN"
+    build_command: null
+    build_result: "NOT_RUN"
+    test_command: null
+    execution_result: "NOT_RUN"
+    scenarios_total: null
+    scenarios_passed: null
+    scenarios_failed: null
+    evidence: []
+  review:
+    verdict: "NOT_REVIEWED"
+    findings: []
+    human_approved: false
+    approved_by: null
+  iterations: []
+  risks: []
+  open_questions: []
