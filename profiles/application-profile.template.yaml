@@ -1,0 +1,31 @@
+profile:
+  name: "REPLACE_WITH_PROFILE_NAME"
+  repository: "owner/repository"
+  allowed_paths: ["REPLACE_WITH_APPROVED_PATH"]
+  excluded_paths: []
+source:
+  language: "DISCOVER_OR_SPECIFY"
+  framework: "DISCOVER_OR_SPECIFY"
+  test_runner: "DISCOVER_OR_SPECIFY"
+  build_tool: "DISCOVER_OR_SPECIFY"
+target:
+  language: "SPECIFY"
+  framework: "SPECIFY"
+  test_runner: "SPECIFY"
+test_data:
+  source_formats: ["xlsx", "csv", "json"]
+  target_format: "json"
+  approved_storage_provider: "PENDING_APPROVAL"
+  vault_mount: "ADMIN_APPROVED_MOUNT"
+  vault_path_prefix: "ADMIN_APPROVED_PREFIX"
+  runtime_identity_reference: "APPROVED_IDENTITY_REFERENCE"
+  # Never place credentials or secret values in this profile.
+execution:
+  build_command: "APPROVED_COMMAND"
+  test_command: "APPROVED_COMMAND"
+  environments: ["SPECIFY"]
+governance:
+  human_approver_role: "SPECIFY"
+  shared_component_owner: "SPECIFY"
+  approval_before_write: true
+  approval_before_execution: true
