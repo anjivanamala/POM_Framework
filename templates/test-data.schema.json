@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Versioned Automation Dataset",
+  "type": "object",
+  "required": ["datasetVersion", "records"],
+  "properties": {
+    "datasetVersion": {"type": "string"},
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["recordKey"],
+        "properties": {
+          "recordKey": {"type": "string"},
+          "scenarioKey": {"type": "string"},
+          "environment": {"type": "string"},
+          "attributes": {"type": "object"},
+          "secretReferences": {
+            "type": "object",
+            "description": "Logical references only; never secret values.",
+            "additionalProperties": {"type": "string"}
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}
